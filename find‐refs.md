@@ -2,7 +2,7 @@
 
 This page explains how to use `gdshrapt find-refs` on the Tower Defence demo, and how to read the output.
 
-> Screenshot (optional): replace the placeholder below with your uploaded image path.
+> Screenshot
 >
 > ![find-refs output screenshot](docs/find-refs-output.png)
 
