@@ -60,7 +60,7 @@ cd GDShrapt-Demo
 Install as a global .NET tool:
 
 ```bash
-dotnet tool install -g GDShrapt.CLI --version 6.0.0-alpha.1
+dotnet tool install -g GDShrapt.CLI --version 6.0.0-alpha.4
 ```
 
 Verify:
