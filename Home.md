@@ -73,7 +73,7 @@ gdshrapt --help
 If you already installed it, update:
 
 ```bash
-dotnet tool update -g GDShrapt.CLI --version 6.0.0-alpha.1
+dotnet tool update -g GDShrapt.CLI --version 6.0.0-alpha.4
 ```
 
 ### 3) Run analysis on the demo
