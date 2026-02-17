@@ -4,7 +4,7 @@ This page explains how to use `gdshrapt find-refs` on the Tower Defence demo, an
 
 > Screenshot
 >
-> ![find-refs output screenshot](docs/find-refs-output.png)
+> ![find-refs output screenshot](https://github.com/elamaunt/GDShrapt-Demo/blob/main/docs/find-refs-output.png)
 
 ---
 
