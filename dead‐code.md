@@ -1,5 +1,3 @@
-# dead‐code
-
 This page explains how to use `gdshrapt dead-code` on the Tower Defence demo, and how to read the output.
 
 > Screenshot
